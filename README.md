@@ -23,6 +23,8 @@ Los datos de estos seis cuadernos son ficticios. Conviene empezar por el del Cap
 | Análisis de correspondencias múltiples con una encuesta de salarios | [abrir](python/02_MCA_salarios_CPS1985.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/python/02_MCA_salarios_CPS1985.ipynb) | [abrir](R/02_MCA_salarios_CPS1985_R.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/R/02_MCA_salarios_CPS1985_R.ipynb) |
 | Ajuste de precios con un sistema de ecuaciones diferenciales | [abrir](python/03_sistema_diferencial_precios.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/python/03_sistema_diferencial_precios.ipynb) | [abrir](R/03_sistema_diferencial_precios_R.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/R/03_sistema_diferencial_precios_R.ipynb) |
 | Lealtad de marca con cadenas de Markov | [abrir](python/04_cadenas_de_Markov_marcas.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/python/04_cadenas_de_Markov_marcas.ipynb) | [abrir](R/04_cadenas_de_Markov_marcas_R.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/R/04_cadenas_de_Markov_marcas_R.ipynb) |
+| **Argentina:** componentes principales de la macroeconomía, 2004 a 2026 | [abrir](python/05_PCA_macroeconomia_Argentina.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/python/05_PCA_macroeconomia_Argentina.ipynb) | [abrir](R/05_PCA_macroeconomia_Argentina_R.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/R/05_PCA_macroeconomia_Argentina_R.ipynb) |
+| **Argentina:** correspondencias múltiples del empleo asalariado (EPH, 2023) | [abrir](python/06_MCA_salarios_EPH_Argentina.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/python/06_MCA_salarios_EPH_Argentina.ipynb) | [abrir](R/06_MCA_salarios_EPH_Argentina_R.ipynb) · [Colab](https://colab.research.google.com/github/donjmvargas/cuadernos-algebra-lineal/blob/main/R/06_MCA_salarios_EPH_Argentina_R.ipynb) |
 
 ## Cómo usarlos
 
@@ -42,7 +44,7 @@ Ejecute las celdas en orden, de arriba hacia abajo, con `Shift + Enter`.
 
 ## Datos
 
-Cada carpeta `datos/` va junto a los cuadernos que la usan. `macrodata.csv` es la base `macrodata` de la biblioteca `statsmodels` de Python (macroeconomía de EE. UU., 1959 a 2009). `CPS1985.csv` es la base `CPS1985` del paquete `AER` de R (534 personas, encuesta CPS de 1985), obtenida de Rdatasets.
+Cada carpeta `datos/` va junto a los cuadernos que la usan. `macrodata.csv` es la base `macrodata` de la biblioteca `statsmodels` de Python (macroeconomía de EE. UU., 1959 a 2009). `CPS1985.csv` es la base `CPS1985` del paquete `AER` de R (534 personas, encuesta CPS de 1985), obtenida de Rdatasets. `macro_argentina.csv` reúne series oficiales (INDEC, BCRA, Ministerio de Economía y Secretaría de Trabajo) de la API de Series de Tiempo de datos.gob.ar, consultada el 22 de diciembre de 2026. `EPH_2023T1.csv` es un extracto propio de la Encuesta Permanente de Hogares del INDEC, primer trimestre de 2023, obtenido a partir de la copia del proyecto `eph` de rOpenSci.
 
 ## Autoría
 
